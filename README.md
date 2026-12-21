@@ -12,7 +12,7 @@ Throughout the SNHU Travel project, I learned that understanding user needs invo
 I believe successful development begins with understanding the problem before trying to build the solution. Working through the different Scrum roles reinforced the importance of planning, communication, and remaining adaptable when new information becomes available. The SNHU Travel project demonstrated this when the application's direction shifted toward wellness and detox travel without requiring the existing work to be abandoned. Moving forward, I would like to incorporate practices such as Sprint Planning, backlog refinement, and regular feedback into my development process. These practices help maintain priorities while allowing room for adjustments throughout development.
 
 
-## Being a Good Team Memer
+## Being a Good Team Member
 
 Being a good team member means understanding your responsibilities while recognizing how your work affects everyone else. The Scrum Master, Product Owner, Developer, and Tester each approach development from different perspectives, but their contributions ultimately support the same objective. Throughout the course, I learned that communication is not simply providing updates. It also involves asking questions, listening to feedback, and helping others work through challenges.
 
